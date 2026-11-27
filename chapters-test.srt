@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:05,000
+Welcome to this video about artificial intelligence.
+
+2
+00:00:12,000 --> 00:00:17,000
+Artificial intelligence is changing education and learning.
+
+3
+00:00:25,000 --> 00:00:30,000
+Students can use AI tools to understand difficult subjects.
+
+4
+00:00:40,000 --> 00:00:45,000
+Now let's discuss how businesses use artificial intelligence.
+
+5
+00:00:55,000 --> 00:01:00,000
+Businesses use AI for customer support and automation.
+
+6
+00:01:10,000 --> 00:01:15,000
+Finally, let's look at the future of artificial intelligence.

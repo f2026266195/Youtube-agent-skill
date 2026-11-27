@@ -1,0 +1,23 @@
+# Python caches & virtual environments
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Secrets & credentials
+.env
+.env.*
+*.pem
+*.key
+*credentials*.json
+*client_secret*.json
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+*.tmp
+*.bak
