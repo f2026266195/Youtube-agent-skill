@@ -38,7 +38,7 @@ Install this skill, then confirm /yt-script works.
 Or clone your published repository (or the upstream repo):
 
 ```bash
-git clone <your-github-repo-url>
+git clone https://github.com/f2026266195/Youtube-agent-skill.git
 cp -r youtube-agent-skill/skills/yt-* ~/.claude/skills/
 ```
 
@@ -122,4 +122,5 @@ writes the line without it.
 ## Licence
 
 MIT. Use it, change it, ship it.
+
 
